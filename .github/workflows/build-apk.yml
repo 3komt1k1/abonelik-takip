@@ -21,8 +21,10 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
-      - name: Build APK with EAS
+      - name: Initialize & Build APK with EAS
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           EAS_NO_VCS: "1"
-        run: eas build --platform android --profile preview --non-interactive --no-wait
+        run: |
+          eas init --account ekomtiki-app --non-interactive || true
+          eas build --platform android --profile preview --non-interactive --no-wait
