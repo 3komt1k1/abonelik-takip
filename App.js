@@ -6,6 +6,7 @@ import {
   TextInput,
   TouchableOpacity,
   SafeAreaView,
+  StatusBar as RNStatusBar,
   Modal,
   Alert,
   ScrollView,
@@ -2116,8 +2117,8 @@ function createStyles(t) {
       justifyContent: 'space-between',
       alignItems: 'center',
       paddingHorizontal: 16,
-      paddingTop: 12,
-      paddingBottom: 6,
+      paddingTop: Platform.OS === 'android' ? (RNStatusBar.currentHeight || 24) + 12 : 14,
+      paddingBottom: 8,
     },
     brandTitle: {
       fontSize: 20,
