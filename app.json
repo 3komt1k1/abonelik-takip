@@ -1,23 +1,16 @@
 {
   "expo": {
-    "name": "Abonelik Takip",
-    "slug": "abonelik-takip",
+    "name": "Ödeme Takip",
+    "slug": "odeme-takip",
     "version": "1.0.0",
     "orientation": "portrait",
-    "userInterfaceStyle": "light",
-    "splash": {
-      "resizeMode": "contain",
-      "backgroundColor": "#0f172a"
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.example.odemetakip"
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.emre.aboneliktakip"
-    },
-    "android": {
-      "package": "com.emre.aboneliktakip",
-      "adaptiveIcon": {
-        "backgroundColor": "#0f172a"
-      }
+      "bundleIdentifier": "com.example.odemetakip"
     }
   }
 }
